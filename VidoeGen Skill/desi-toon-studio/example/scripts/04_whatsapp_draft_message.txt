@@ -1,0 +1,31 @@
+TITLE: Raat Ka Draft Message
+GENRE: Tech / Paranormal Stalker
+EST. DURATION: 60 seconds (9:16 Vertical Reel/Short)
+ACCENT COLOR: #22c55e
+SFX CUES: screen_wake, soft_typing_ticks, message_pop, breath_hold, glitch_snap
+
+=== VOICEOVER SCRIPT ===
+Mere phone par mere hi chat box mein koi khud-ba-khud message type kar raha tha.
+Raat ke 2 baje main apna phone lock karke table par rakh chuka tha.
+Screen achanak on hui. Mere WhatsApp ka 'You' wala self-chat khula hua tha.
+Typing bar mein ek-ek akshar apne aap likha ja raha tha.
+Pehla message aaya — 'Apna fan band mat karna.'
+Main darr ke mare seedha baith gaya aur phone ko utha liya.
+Doosra message type hua — 'Haan, abhi seedhe bed se mat utaro.'
+Mera haath kaamp raha tha. Maine internet band karne ke liye swipe kiya.
+Flight mode on hote hi... screen par teesra message aaya.
+'Data band karne se main bed ke neeche se chala nahi jaunga.'
+
+=== SCENE & CAPTION BREAKDOWN ===
+Scene 1: Dark table, glowing smartphone opening self-chat screen
+  Caption: "Mere phone mein koi khud type kar raha tha."
+Scene 2: Close-up of message bubble appearing: 'Fan band mat karna.'
+  Caption: "Pehla message: Fan band mat karna."
+Scene 3: Hands gripping phone tightly, sweat drop, blue glow on face
+  Caption: "Doosra message: Bed se mat utaro."
+Scene 4: Control center toggling Airplane Mode ON
+  Caption: "Maine ghabra kar Flight Mode on kiya."
+Scene 5: Final message appearing even with Airplane icon active
+  Caption: "'Main bed ke neeche se chala nahi jaunga.'"
+Scene 6: Slow camera tilt down toward dark gap under the bed
+  Caption: "Bed ke neeche se aawaaz aayi."

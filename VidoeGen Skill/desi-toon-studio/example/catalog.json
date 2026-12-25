@@ -1,0 +1,468 @@
+{
+  "pack": "10 Hinglish Horror Story Scripts",
+  "count": 10,
+  "stories": [
+    {
+      "id": "01",
+      "slug": "lift_ka_13wa_button",
+      "title": "Lift Ka 13wa Button",
+      "genre": "Urban / Elevator Psychological Horror",
+      "duration_est_sec": 62,
+      "accent_color": "#e63946",
+      "hook": "Meri building mein sirf 12 floors hain... par aaj raat lift mein 13wa button jal raha tha.",
+      "voiceover": "Meri building mein sirf 12 floors hain... par aaj raat lift mein 13wa button jal raha tha.\nRaat ke 2 baj kar 10 minute ho rahe the. Main office se thak kar lauta aur seedha lift mein ghusa.\nMaine apna floor — 9 — dabaya. Darwaaza band hua aur lift upar chalne lagi.\nLekin 9 par rukne ki jagah, display par 10... 11... 12... aur phir ek ajeeb si light chamki.\nPanel par 13 likha hua tha. Jo pehle kabhi wahan tha hi nahi.\nLift ek jhatke se ruki. Darwaaza dheere se khula... bahar bilkul andhera tha.\nSirf ek hi aawaaz aa rahi thi — mere hi jute ki, jo us andhere mein meri taraf chal kar aa rahi thi.\nMaine panic mein 'Close' button dabaya... par lift ka darwaaza khula hi raha.\nTabhi mere phone par ek notification aaya — 'Aapka floor aa gaya hai, bahar aa jao.'\nAur peeche se kisi ne mere kandhe par haath rakh kar kaha... '13 par sab apni jagah badal lete hain.'",
+      "sfx": [
+        "elevator_hum",
+        "button_beep",
+        "hydraulic_jolt",
+        "footsteps_echo",
+        "phone_ping",
+        "low_sting"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Dimly lit elevator interior, buttons 1-12 glowing faintly, red button 13 flickering",
+          "caption": "Building mein sirf 12 floors hain..."
+        },
+        {
+          "scene": 2,
+          "visual": "Digital floor display counting up: 9 -> 10 -> 11 -> 12 -> 13 glitch",
+          "caption": "Par lift 9 par nahi ruki."
+        },
+        {
+          "scene": 3,
+          "visual": "Elevator doors slowly parting into pure pitch-black corridor",
+          "caption": "Darwaaza khula... bahar sirf andhera tha."
+        },
+        {
+          "scene": 4,
+          "visual": "Close-up of panicked face lit by flickering red panel",
+          "caption": "Mere hi juto ki aawaaz paas aa rahi thi."
+        },
+        {
+          "scene": 5,
+          "visual": "Hand frantically pressing Close button with camera shake",
+          "caption": "'Close' button kaam nahi kar raha tha."
+        },
+        {
+          "scene": 6,
+          "visual": "Phone screen notification glowing + dark silhouette hand touching shoulder",
+          "caption": "'13 par sab apni jagah badal lete hain.'"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "slug": "mera_khud_ka_cctv",
+      "title": "Mera Khud Ka CCTV",
+      "genre": "Found-Footage / Home Invasion Suspense",
+      "duration_est_sec": 65,
+      "accent_color": "#00d4ff",
+      "hook": "Main kamre mein akela so raha tha... jab maine apne ghar ka live CCTV khola.",
+      "voiceover": "Main kamre mein akela so raha tha... jab raat ke 3 baje mere phone par motion alert aaya.\nMaine neend mein hi apne flat ka live CCTV app khol liya.\nMain screen dekh kar jam gaya. Hallway camera mein koi khada tha... bilkul meri hi t-shirt mein.\nPehle laga koi purani recording glitch ho rahi hai.\nIsliye maine check karne ke liye apna right haath upar uthaya.\nCamera wale aadmi ne kuch nahi kiya. Bas dheere se gardan ghumai aur seedha lens ki taraf dekh kar muskuraya.\nAgla motion alert mere bedroom door ka aaya.\nAb main darwaaze ke peeche chhup kar dekh raha hoon... aur screen par ab woh mera phone dekh raha hai.\nMujhe ek hi baat samajh nahi aa rahi... agar woh bahar hai, toh mere bed par chadar ke neeche kaun so raha hai?",
+      "sfx": [
+        "phone_alert_chime",
+        "cctv_static",
+        "heartbeat_slow",
+        "door_creak",
+        "bass_drop"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Dark bedroom, phone lighting up on nightstand: MOTION DETECTED",
+          "caption": "Raat 3 baje motion alert aaya."
+        },
+        {
+          "scene": 2,
+          "visual": "Greenish night-vision CCTV feed of empty hallway with figure in same T-shirt",
+          "caption": "Hallway mein koi meri hi t-shirt mein tha."
+        },
+        {
+          "scene": 3,
+          "visual": "Protagonist raising right hand in bed, lit by blue screen glow",
+          "caption": "Check karne ke liye maine haath uthaya."
+        },
+        {
+          "scene": 4,
+          "visual": "CCTV figure snapping head straight toward camera lens with eerie smile",
+          "caption": "Usne seedha camera mein dekh kar muskuraya."
+        },
+        {
+          "scene": 5,
+          "visual": "Red alert banner: BEDROOM DOOR MOTION",
+          "caption": "Agla alert mere bedroom door ka aaya."
+        },
+        {
+          "scene": 6,
+          "visual": "Wide shot revealing lump breathing slowly under the bedsheet",
+          "caption": "Toh mere bed par kaun so raha hai?"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "slug": "akhiri_metro_station",
+      "title": "Akhiri Metro Station",
+      "genre": "Transit / Liminal Space Horror",
+      "duration_est_sec": 68,
+      "accent_color": "#f59e0b",
+      "hook": "Last metro mein sirf main tha... aur phir ek aisa station aaya jo map par nahi tha.",
+      "voiceover": "Last metro mein sirf main tha... aur phir ek aisa station aaya jo map par nahi tha.\nRaat ke 11:45 ho rahe the. Main khidki ke paas baith kar earphones laga chuka tha.\nAchanak train ke lights do baar blink hui aur speed bilkul slow ho gayi.\nSpeaker par announcement hua — 'Agla station... Sector Zero.'\nMaine upar route map dekha. Wahan aisa koi station hi nahi tha.\nTrain ek khali, peeli light wale platform par ruki. Ek bhi aadmi nahi tha — sirf sabhi benches par purane bags rakhe the.\nMeri nazar ek neele backpack par padi. Us par mera hi naam likha tha.\nMain uthne hi wala tha ki saamne ke sheeshe mein train ke andar koi aur seat par baitha dikha.\nDarwaaze band hone se theek pehle speaker par phir aawaaz aayi — 'Kripya apna pehla shareer platform par hi chhod dein.'",
+      "sfx": [
+        "metro_rumble",
+        "fluorescent_flicker",
+        "pa_chime",
+        "brake_screech",
+        "door_beep",
+        "horror_swell"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Empty blue-tinted metro coach, flickering overhead LED strips",
+          "caption": "Last metro mein sirf main akela tha."
+        },
+        {
+          "scene": 2,
+          "visual": "LED route board glitching to show: SECTOR ZERO",
+          "caption": "Announcement hua: Agla station, Sector Zero."
+        },
+        {
+          "scene": 3,
+          "visual": "Abandoned yellow-lit platform lined with unattended backpacks",
+          "caption": "Platform par sirf purane bags rakhe the."
+        },
+        {
+          "scene": 4,
+          "visual": "Close-up of blue backpack with protagonist name tag",
+          "caption": "Ek neele bag par mera hi naam tha."
+        },
+        {
+          "scene": 5,
+          "visual": "Reflection in dark metro window showing silhouette seated behind him",
+          "caption": "Sheeshe mein koi aur mere peeche baitha tha."
+        },
+        {
+          "scene": 6,
+          "visual": "Metro doors closing with amber warning flash",
+          "caption": "'Apna pehla shareer yahin chhod dein.'"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "slug": "whatsapp_draft_message",
+      "title": "Raat Ka Draft Message",
+      "genre": "Tech / Paranormal Stalker",
+      "duration_est_sec": 60,
+      "accent_color": "#22c55e",
+      "hook": "Mere phone par mere hi chat box mein koi khud-ba-khud message type kar raha tha.",
+      "voiceover": "Mere phone par mere hi chat box mein koi khud-ba-khud message type kar raha tha.\nRaat ke 2 baje main apna phone lock karke table par rakh chuka tha.\nScreen achanak on hui. Mere WhatsApp ka 'You' wala self-chat khula hua tha.\nTyping bar mein ek-ek akshar apne aap likha ja raha tha.\nPehla message aaya — 'Apna fan band mat karna.'\nMain darr ke mare seedha baith gaya aur phone ko utha liya.\nDoosra message type hua — 'Haan, abhi seedhe bed se mat utaro.'\nMera haath kaamp raha tha. Maine internet band karne ke liye swipe kiya.\nFlight mode on hote hi... screen par teesra message aaya.\n'Data band karne se main bed ke neeche se chala nahi jaunga.'",
+      "sfx": [
+        "screen_wake",
+        "soft_typing_ticks",
+        "message_pop",
+        "breath_hold",
+        "glitch_snap"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Dark table, glowing smartphone opening self-chat screen",
+          "caption": "Mere phone mein koi khud type kar raha tha."
+        },
+        {
+          "scene": 2,
+          "visual": "Close-up of message bubble appearing: 'Fan band mat karna.'",
+          "caption": "Pehla message: Fan band mat karna."
+        },
+        {
+          "scene": 3,
+          "visual": "Hands gripping phone tightly, sweat drop, blue glow on face",
+          "caption": "Doosra message: Bed se mat utaro."
+        },
+        {
+          "scene": 4,
+          "visual": "Control center toggling Airplane Mode ON",
+          "caption": "Maine ghabra kar Flight Mode on kiya."
+        },
+        {
+          "scene": 5,
+          "visual": "Final message appearing even with Airplane icon active",
+          "caption": "'Main bed ke neeche se chala nahi jaunga.'"
+        },
+        {
+          "scene": 6,
+          "visual": "Slow camera tilt down toward dark gap under the bed",
+          "caption": "Bed ke neeche se aawaaz aayi."
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "slug": "sheeshe_mein_3_second",
+      "title": "Sheeshe Mein 3 Second",
+      "genre": "Mirror / Uncanny Doppelgänger",
+      "duration_est_sec": 62,
+      "accent_color": "#e63946",
+      "hook": "Aaj raat jab maine munh dhoya... bathroom ke sheeshe mein mera chehra 3 second late hila.",
+      "voiceover": "Aaj raat jab maine munh dhoya... bathroom ke sheeshe mein mera chehra 3 second late hila.\nPehle mujhe laga neend ki wajah se lag raha hai.\nIsliye maine apna haath upar uthaya aur turant neeche kar liya.\nSheeshe wala main bilkul seedha khada raha... aur poori 3 second baad uska haath utha.\nMera dil zor se dhadakne laga. Maine peeche mud kar bathroom ke darwaaze ki taraf bhaagne ki koshish ki.\nLekin sheeshe se ruk kar maine jo dekha, usne mere pair jama diye.\nMera reflection bhaaga nahi. Woh dheere se sheeshe ke paas aaya... aur andar se glass par ungli rakh di.\nPhir mere peeche se ek sardi bhari aawaaz aayi — 'Ek baar tu andar aa ja, baahar ka kaam main dekh lunga.'",
+      "sfx": [
+        "water_drip",
+        "fluorescent_buzz",
+        "heartbeat_rising",
+        "glass_tap",
+        "reverse_whoosh"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Dim tiled bathroom mirror, cold blue overhead light, water dripping",
+          "caption": "Mera chehra 3 second late hila."
+        },
+        {
+          "scene": 2,
+          "visual": "Protagonist lowers hand while reflection's hand stays raised",
+          "caption": "3 second baad uska haath utha."
+        },
+        {
+          "scene": 3,
+          "visual": "Heartbeat visual pulse, red rim lighting creeping in",
+          "caption": "Mera dil zor se dhadakne laga."
+        },
+        {
+          "scene": 4,
+          "visual": "Reflection leaning close to glass, pressing fingertip from inside",
+          "caption": "Usne andar se sheeshe par ungli rakh di."
+        },
+        {
+          "scene": 5,
+          "visual": "Fogged mirror condensation forming a dark smiling outline",
+          "caption": "'Tu andar aa ja... baahar main dekh lunga.'"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "slug": "khaali_flat_ka_ac",
+      "title": "Khaali Flat Ka AC",
+      "genre": "Apartment Mystery / Atmospheric Dread",
+      "duration_est_sec": 64,
+      "accent_color": "#38bdf8",
+      "hook": "Mere upar wala flat 4 saal se taala laga hai... phir har raat uska AC 16 degree par kyun chalta hai?",
+      "voiceover": "Mere upar wala flat 4 saal se taala laga hai... phir har raat uska AC 16 degree par kyun chalta hai?\nGarmiyon ki raat thi aur mera kamra achanak barf jaisa thanda ho gaya.\nMaine balcony mein jaakar upar dekha. Upar wale flat ke AC ka paani tezi se tapak raha tha.\nGuard se poocha toh usne haath kaamp kar bataya — 'Sir, wahan ka meter toh 2022 se kat chuka hai.'\nAgli raat jab thand phir badhi, maine chhat se neeche jhaank kar uski balcony ka darwaaza dekha.\nGlass par andar se dhundhla paani jama tha... aur kisi ne haath se likha tha — '16 DEGREE KAM HAI.'\nJaise hi maine woh padha, mere kamre ka AC remote apne aap table par baja.\nScreen par temperature badal kar 14... 10... 4... aur phir 'FREEZE' ho gaya.",
+      "sfx": [
+        "ac_hum",
+        "water_drip_fast",
+        "wind_chill",
+        "remote_beep",
+        "ice_crack"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Night apartment exterior, dark locked balcony above with dripping AC",
+          "caption": "Upar wala flat 4 saal se band hai."
+        },
+        {
+          "scene": 2,
+          "visual": "Breath mist inside bedroom, frost creeping along window corner",
+          "caption": "Kamra achanak barf jaisa thanda ho gaya."
+        },
+        {
+          "scene": 3,
+          "visual": "Close-up of fogged glass door showing handwritten message",
+          "caption": "Sheeshe par likha tha: '16 DEGREE KAM HAI.'"
+        },
+        {
+          "scene": 4,
+          "visual": "AC remote glowing on nightstand clicking down: 16 -> 10 -> 4",
+          "caption": "Remote apne aap temperature gira raha tha."
+        },
+        {
+          "scene": 5,
+          "visual": "Screen flashes blue FREEZE with icy vignette",
+          "caption": "Aur phir screen 'FREEZE' ho gayi."
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "slug": "delivery_order_02am",
+      "title": "Delivery Order 2:10 AM",
+      "genre": "Urban Suspense / Real-Life Dread",
+      "duration_est_sec": 63,
+      "accent_color": "#fb923c",
+      "hook": "Raat 2:10 par mere darwaaze par food delivery aayi... jabki maine kuch order hi nahi kiya tha.",
+      "voiceover": "Raat 2:10 par mere darwaaze par food delivery aayi... jabki maine kuch order hi nahi kiya tha.\nPeephole se dekha toh ek brown paper bag zameen par rakha tha. Koi delivery boy nahi tha.\nMaine darwaaza thoda sa khola aur bag andar le aaya.\nBill par mera naam, mera flat number, aur payment mode mein likha tha — 'ALREADY PAID.'\nBag ke andar khana nahi tha. Sirf ek safed chhota note rakha tha.\nUs par mera hi handwriting tha — 'Peechhe wala balcony lock kar lena. Main 2:15 par aaunga.'\nMaine ghabra kar ghadi dekhi. 2:14 ho chuke the.\nMain balcony ki taraf bhaaga... par wahan ka darwaaza pehle se hi thoda sa khula hua tha.",
+      "sfx": [
+        "doorbell_night",
+        "paper_rustle",
+        "clock_ticking",
+        "balcony_slide",
+        "low_impact"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Peephole fish-eye view of empty hallway with brown delivery bag",
+          "caption": "2:10 AM par bina order delivery aayi."
+        },
+        {
+          "scene": 2,
+          "visual": "Close-up of printed receipt showing ALREADY PAID",
+          "caption": "Bill par likha tha: ALREADY PAID."
+        },
+        {
+          "scene": 3,
+          "visual": "Hand pulling folded white note out of brown bag",
+          "caption": "Andar khana nahi... ek note tha."
+        },
+        {
+          "scene": 4,
+          "visual": "Digital clock ticking from 02:14 to 02:15",
+          "caption": "'Balcony lock kar lena. Main 2:15 par aaunga.'"
+        },
+        {
+          "scene": 5,
+          "visual": "Sliding balcony curtain billowing inward from open glass door",
+          "caption": "Balcony pehle se hi khuli hui thi."
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "slug": "purani_selfie_mein_piche",
+      "title": "Purani Selfie Mein Piche",
+      "genre": "Digital Curse / Visual Escalation",
+      "duration_est_sec": 60,
+      "accent_color": "#a855f7",
+      "hook": "Jitni baar maine woh photo delete ki... piche khada saaya ek kadam aur paas aa gaya.",
+      "voiceover": "Jitni baar maine woh photo delete ki... piche khada saaya ek kadam aur paas aa gaya.\nKal raat maine apne kamre mein ek normal selfie li thi.\nZoom karke dekha toh darwaaze ke kone mein ek kaala saaya khada tha.\nDarr ke mare maine turant woh photo delete kar di.\nLekin 1 minute baad gallery mein wahi photo phir se aa gayi... is baar woh saaya bed ke paas tha.\nMaine gusse mein use 'Recently Deleted' se bhi permanently mita diya.\nPhone vibrate hua. Nayi selfie apne aap save ho gayi thi.\nIs baar photo mein kamra khaali nahi tha — koi bilkul mere kaan ke paas khada tha.\nAur caption mein likha tha — 'Ab delete karne ke liye kuch bacha nahi.'",
+      "sfx": [
+        "camera_shutter",
+        "trash_click",
+        "phone_vibrate",
+        "glitch_burst",
+        "whisper_sting"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Smartphone gallery showing dark bedroom selfie with distant doorway shadow",
+          "caption": "Peeche darwaaze par ek saaya tha."
+        },
+        {
+          "scene": 2,
+          "visual": "Delete button tap animation with subtle shake",
+          "caption": "Maine photo turant delete kar di."
+        },
+        {
+          "scene": 3,
+          "visual": "Same selfie reappearing, shadow now standing beside bed",
+          "caption": "Photo wapas aayi... saaya aur paas tha."
+        },
+        {
+          "scene": 4,
+          "visual": "Permanent delete confirmation popup flashing red",
+          "caption": "Recently Deleted se bhi mita diya."
+        },
+        {
+          "scene": 5,
+          "visual": "Final selfie frame with looming shadow inches behind ear",
+          "caption": "'Ab delete karne ke liye kuch bacha nahi.'"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "slug": "band_phone_ka_alarm",
+      "title": "Band Phone Ka Alarm",
+      "genre": "Midnight Thriller / Twist Ending",
+      "duration_est_sec": 58,
+      "accent_color": "#ef4444",
+      "hook": "Mera phone switched off tha... phir bhi raat 3:03 par alarm baj gaya.",
+      "voiceover": "Mera phone switched off tha... phir bhi raat 3:03 par alarm baj gaya.\nBattery zero thi, screen kaali thi — sirf alarm ki tez aawaaz poore kamre mein goonj rahi thi.\nMain ghabra kar utha aur screen par nazar padi.\nAlarm ka naam likha tha — 'UTH JAO, KOI ALMARI MEIN HAI.'\nMaine socha kisi dost ne mazak mein lagaya hoga.\nMain almari ke paas gaya aur dheere se handle pakda.\nTabhi phone par dusra alarm baj gaya — 'MAINE DARWAAZA KHOLNE KO NAHI KAHA THA.'\nAur usi pal almari ke andar se kisi ne mera phone band kar diya.",
+      "sfx": [
+        "alarm_piercing",
+        "power_hum",
+        "wood_creak",
+        "sudden_silence",
+        "low_boom"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Dead phone with 0% red battery icon blaring pulsing sound rings",
+          "caption": "Phone off tha... phir bhi alarm baja."
+        },
+        {
+          "scene": 2,
+          "visual": "Alarm label text zooming in: 'KOI ALMARI MEIN HAI'",
+          "caption": "Alarm par likha tha: 'Koi almari mein hai.'"
+        },
+        {
+          "scene": 3,
+          "visual": "Hand reaching slowly toward tall dark wooden wardrobe handle",
+          "caption": "Maine dheere se almari ka handle pakda."
+        },
+        {
+          "scene": 4,
+          "visual": "Second alarm flashing red across screen",
+          "caption": "'Kholne ko nahi kaha tha.'"
+        },
+        {
+          "scene": 5,
+          "visual": "Wardrobe crack widening slightly, sudden blackout",
+          "caption": "Andar se kisi ne phone band kar diya."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "slug": "doosra_darwaza",
+      "title": "Chhat Ka Doosra Darwaza",
+      "genre": "PG / Locked-Room Horror",
+      "duration_est_sec": 66,
+      "accent_color": "#f43f5e",
+      "hook": "Sasta PG mila toh le liya... par maalik ne chhat wale doosre darwaaze ko dekhne se bhi mana kiya tha.",
+      "voiceover": "Sasta PG mila toh le liya... par maalik ne chhat wale doosre darwaaze ko dekhne se bhi mana kiya tha.\nKamre ke ek kone mein ek purana lohe ka darwaaza tha, jis par teen taale lage the.\nDo raat tak sab shaant raha. Teesre din theek 3:14 baje wahan se dastak hui.\nTeen baar... dhak... dhak... dhak.\nMaine dheere se kundi ke paas kaan lagaya. Andar se meri hi aawaaz aayi — 'Bhai, taala khol de, neeche se koi aa raha hai.'\nMujhe paseena aa gaya. Main seedha peeche hat gaya aur main door ki taraf bhaaga.\nPar tabhi meri nazar apne kamre ke bahar lage taale par gayi.\nWoh taala bahar se band tha... aur kisi ne dheere se main door ke neeche se chabi andar sarka di.",
+      "sfx": [
+        "iron_knock_3",
+        "metal_chain",
+        "muffled_voice",
+        "running_steps",
+        "key_slide"
+      ],
+      "scenes": [
+        {
+          "scene": 1,
+          "visual": "Old rusted iron door in corner locked with 3 heavy padlocks",
+          "caption": "Doosre darwaaze par teen taale lage the."
+        },
+        {
+          "scene": 2,
+          "visual": "Clock glowing 03:14 AM while iron door vibrates on 3 knocks",
+          "caption": "Theek 3:14 baje teen baar dastak hui."
+        },
+        {
+          "scene": 3,
+          "visual": "Ear leaning toward keyhole, cold blue rim lighting",
+          "caption": "Andar se meri hi aawaaz aa rahi thi."
+        },
+        {
+          "scene": 4,
+          "visual": "Protagonist pulling main door handle — locked tight",
+          "caption": "Main door bahar se band tha."
+        },
+        {
+          "scene": 5,
+          "visual": "Close-up of tarnished iron key sliding slowly under door gap",
+          "caption": "Chabi neeche se andar sarka di gayi."
+        }
+      ]
+    }
+  ]
+}

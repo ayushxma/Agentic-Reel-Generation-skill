@@ -1,0 +1,30 @@
+TITLE: Akhiri Metro Station
+GENRE: Transit / Liminal Space Horror
+EST. DURATION: 68 seconds (9:16 Vertical Reel/Short)
+ACCENT COLOR: #f59e0b
+SFX CUES: metro_rumble, fluorescent_flicker, pa_chime, brake_screech, door_beep, horror_swell
+
+=== VOICEOVER SCRIPT ===
+Last metro mein sirf main tha... aur phir ek aisa station aaya jo map par nahi tha.
+Raat ke 11:45 ho rahe the. Main khidki ke paas baith kar earphones laga chuka tha.
+Achanak train ke lights do baar blink hui aur speed bilkul slow ho gayi.
+Speaker par announcement hua — 'Agla station... Sector Zero.'
+Maine upar route map dekha. Wahan aisa koi station hi nahi tha.
+Train ek khali, peeli light wale platform par ruki. Ek bhi aadmi nahi tha — sirf sabhi benches par purane bags rakhe the.
+Meri nazar ek neele backpack par padi. Us par mera hi naam likha tha.
+Main uthne hi wala tha ki saamne ke sheeshe mein train ke andar koi aur seat par baitha dikha.
+Darwaaze band hone se theek pehle speaker par phir aawaaz aayi — 'Kripya apna pehla shareer platform par hi chhod dein.'
+
+=== SCENE & CAPTION BREAKDOWN ===
+Scene 1: Empty blue-tinted metro coach, flickering overhead LED strips
+  Caption: "Last metro mein sirf main akela tha."
+Scene 2: LED route board glitching to show: SECTOR ZERO
+  Caption: "Announcement hua: Agla station, Sector Zero."
+Scene 3: Abandoned yellow-lit platform lined with unattended backpacks
+  Caption: "Platform par sirf purane bags rakhe the."
+Scene 4: Close-up of blue backpack with protagonist name tag
+  Caption: "Ek neele bag par mera hi naam tha."
+Scene 5: Reflection in dark metro window showing silhouette seated behind him
+  Caption: "Sheeshe mein koi aur mere peeche baitha tha."
+Scene 6: Metro doors closing with amber warning flash
+  Caption: "'Apna pehla shareer yahin chhod dein.'"

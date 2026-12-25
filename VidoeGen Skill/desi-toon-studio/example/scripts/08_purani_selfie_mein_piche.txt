@@ -1,0 +1,28 @@
+TITLE: Purani Selfie Mein Piche
+GENRE: Digital Curse / Visual Escalation
+EST. DURATION: 60 seconds (9:16 Vertical Reel/Short)
+ACCENT COLOR: #a855f7
+SFX CUES: camera_shutter, trash_click, phone_vibrate, glitch_burst, whisper_sting
+
+=== VOICEOVER SCRIPT ===
+Jitni baar maine woh photo delete ki... piche khada saaya ek kadam aur paas aa gaya.
+Kal raat maine apne kamre mein ek normal selfie li thi.
+Zoom karke dekha toh darwaaze ke kone mein ek kaala saaya khada tha.
+Darr ke mare maine turant woh photo delete kar di.
+Lekin 1 minute baad gallery mein wahi photo phir se aa gayi... is baar woh saaya bed ke paas tha.
+Maine gusse mein use 'Recently Deleted' se bhi permanently mita diya.
+Phone vibrate hua. Nayi selfie apne aap save ho gayi thi.
+Is baar photo mein kamra khaali nahi tha — koi bilkul mere kaan ke paas khada tha.
+Aur caption mein likha tha — 'Ab delete karne ke liye kuch bacha nahi.'
+
+=== SCENE & CAPTION BREAKDOWN ===
+Scene 1: Smartphone gallery showing dark bedroom selfie with distant doorway shadow
+  Caption: "Peeche darwaaze par ek saaya tha."
+Scene 2: Delete button tap animation with subtle shake
+  Caption: "Maine photo turant delete kar di."
+Scene 3: Same selfie reappearing, shadow now standing beside bed
+  Caption: "Photo wapas aayi... saaya aur paas tha."
+Scene 4: Permanent delete confirmation popup flashing red
+  Caption: "Recently Deleted se bhi mita diya."
+Scene 5: Final selfie frame with looming shadow inches behind ear
+  Caption: "'Ab delete karne ke liye kuch bacha nahi.'"

@@ -1,0 +1,30 @@
+TITLE: Mera Khud Ka CCTV
+GENRE: Found-Footage / Home Invasion Suspense
+EST. DURATION: 65 seconds (9:16 Vertical Reel/Short)
+ACCENT COLOR: #00d4ff
+SFX CUES: phone_alert_chime, cctv_static, heartbeat_slow, door_creak, bass_drop
+
+=== VOICEOVER SCRIPT ===
+Main kamre mein akela so raha tha... jab raat ke 3 baje mere phone par motion alert aaya.
+Maine neend mein hi apne flat ka live CCTV app khol liya.
+Main screen dekh kar jam gaya. Hallway camera mein koi khada tha... bilkul meri hi t-shirt mein.
+Pehle laga koi purani recording glitch ho rahi hai.
+Isliye maine check karne ke liye apna right haath upar uthaya.
+Camera wale aadmi ne kuch nahi kiya. Bas dheere se gardan ghumai aur seedha lens ki taraf dekh kar muskuraya.
+Agla motion alert mere bedroom door ka aaya.
+Ab main darwaaze ke peeche chhup kar dekh raha hoon... aur screen par ab woh mera phone dekh raha hai.
+Mujhe ek hi baat samajh nahi aa rahi... agar woh bahar hai, toh mere bed par chadar ke neeche kaun so raha hai?
+
+=== SCENE & CAPTION BREAKDOWN ===
+Scene 1: Dark bedroom, phone lighting up on nightstand: MOTION DETECTED
+  Caption: "Raat 3 baje motion alert aaya."
+Scene 2: Greenish night-vision CCTV feed of empty hallway with figure in same T-shirt
+  Caption: "Hallway mein koi meri hi t-shirt mein tha."
+Scene 3: Protagonist raising right hand in bed, lit by blue screen glow
+  Caption: "Check karne ke liye maine haath uthaya."
+Scene 4: CCTV figure snapping head straight toward camera lens with eerie smile
+  Caption: "Usne seedha camera mein dekh kar muskuraya."
+Scene 5: Red alert banner: BEDROOM DOOR MOTION
+  Caption: "Agla alert mere bedroom door ka aaya."
+Scene 6: Wide shot revealing lump breathing slowly under the bedsheet
+  Caption: "Toh mere bed par kaun so raha hai?"

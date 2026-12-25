@@ -1,0 +1,27 @@
+TITLE: Khaali Flat Ka AC
+GENRE: Apartment Mystery / Atmospheric Dread
+EST. DURATION: 64 seconds (9:16 Vertical Reel/Short)
+ACCENT COLOR: #38bdf8
+SFX CUES: ac_hum, water_drip_fast, wind_chill, remote_beep, ice_crack
+
+=== VOICEOVER SCRIPT ===
+Mere upar wala flat 4 saal se taala laga hai... phir har raat uska AC 16 degree par kyun chalta hai?
+Garmiyon ki raat thi aur mera kamra achanak barf jaisa thanda ho gaya.
+Maine balcony mein jaakar upar dekha. Upar wale flat ke AC ka paani tezi se tapak raha tha.
+Guard se poocha toh usne haath kaamp kar bataya — 'Sir, wahan ka meter toh 2022 se kat chuka hai.'
+Agli raat jab thand phir badhi, maine chhat se neeche jhaank kar uski balcony ka darwaaza dekha.
+Glass par andar se dhundhla paani jama tha... aur kisi ne haath se likha tha — '16 DEGREE KAM HAI.'
+Jaise hi maine woh padha, mere kamre ka AC remote apne aap table par baja.
+Screen par temperature badal kar 14... 10... 4... aur phir 'FREEZE' ho gaya.
+
+=== SCENE & CAPTION BREAKDOWN ===
+Scene 1: Night apartment exterior, dark locked balcony above with dripping AC
+  Caption: "Upar wala flat 4 saal se band hai."
+Scene 2: Breath mist inside bedroom, frost creeping along window corner
+  Caption: "Kamra achanak barf jaisa thanda ho gaya."
+Scene 3: Close-up of fogged glass door showing handwritten message
+  Caption: "Sheeshe par likha tha: '16 DEGREE KAM HAI.'"
+Scene 4: AC remote glowing on nightstand clicking down: 16 -> 10 -> 4
+  Caption: "Remote apne aap temperature gira raha tha."
+Scene 5: Screen flashes blue FREEZE with icy vignette
+  Caption: "Aur phir screen 'FREEZE' ho gayi."
