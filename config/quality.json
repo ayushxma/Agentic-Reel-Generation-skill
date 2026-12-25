@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hook_scene_max_seconds": 4.2,
+  "max_reel_seconds": 90,
+  "scene_max_seconds_before_warning": 5.0,
+  "scene_min_seconds_before_warning": 2.0,
+  "voice_duration_tolerance_seconds": 0.1,
+  "duration_tolerance_seconds": 0.3,
+  "minimum_editorial_pillar_score": 8.0,
+  "fresh_qa_required_for_release": true
+}

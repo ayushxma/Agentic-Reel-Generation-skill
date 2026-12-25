@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "caption_y": {
+    "mythology": 0.76,
+    "learning": 0.76,
+    "cartoon": 0.76,
+    "horror": 0.815,
+    "default": 0.76
+  },
+  "caption_y_min": 0.68,
+  "caption_y_max": 0.86,
+  "ui_overlap_warning_below": 0.82,
+  "horizontal_padding_fraction": 0.06
+}

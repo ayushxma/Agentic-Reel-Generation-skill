@@ -1,0 +1,90 @@
+{
+  "source": "https://polyhaven.com",
+  "license": "CC0-1.0",
+  "assets": {
+    "temple_stone": {
+      "id": "red_sandstone_wall",
+      "page": "https://polyhaven.com/a/red_sandstone_wall",
+      "files": {
+        "base_color": "assets/polyhaven/red_sandstone_wall/base_color.jpg",
+        "normal": "assets/polyhaven/red_sandstone_wall/normal.jpg",
+        "roughness": "assets/polyhaven/red_sandstone_wall/roughness.jpg"
+      },
+      "authors": [
+        "Amal Kumar"
+      ],
+      "license": "CC0-1.0"
+    },
+    "aged_wall": {
+      "id": "damaged_plaster",
+      "page": "https://polyhaven.com/a/damaged_plaster",
+      "files": {
+        "base_color": "assets/polyhaven/damaged_plaster/base_color.jpg",
+        "normal": "assets/polyhaven/damaged_plaster/normal.jpg",
+        "roughness": "assets/polyhaven/damaged_plaster/roughness.jpg"
+      },
+      "authors": [
+        "Amal Kumar"
+      ],
+      "license": "CC0-1.0"
+    },
+    "wood_floor": {
+      "id": "old_wood_floor",
+      "page": "https://polyhaven.com/a/old_wood_floor",
+      "files": {
+        "base_color": "assets/polyhaven/old_wood_floor/base_color.jpg",
+        "normal": "assets/polyhaven/old_wood_floor/normal.jpg",
+        "roughness": "assets/polyhaven/old_wood_floor/roughness.jpg"
+      },
+      "authors": [
+        "Guillaume Monsergent"
+      ],
+      "license": "CC0-1.0"
+    },
+    "moonlight": {
+      "id": "qwantani_moonrise",
+      "page": "https://polyhaven.com/a/qwantani_moonrise",
+      "files": {
+        "environment": "assets/polyhaven/qwantani_moonrise/environment.hdr"
+      },
+      "authors": [
+        "Greg Zaal",
+        "Jarod Guest"
+      ],
+      "license": "CC0-1.0"
+    },
+    "diya": {
+      "id": "brass_diya_lantern",
+      "page": "https://polyhaven.com/a/brass_diya_lantern",
+      "files": {
+        "blend": "assets/polyhaven/brass_diya_lantern/brass_diya_lantern_1k.blend"
+      },
+      "authors": [
+        "Bhargav Kubal"
+      ],
+      "license": "CC0-1.0"
+    },
+    "castle_door": {
+      "id": "large_castle_door",
+      "page": "https://polyhaven.com/a/large_castle_door",
+      "license": "CC0-1.0",
+      "authors": [
+        "Tina"
+      ],
+      "files": {
+        "blend": "assets/polyhaven/large_castle_door/large_castle_door_1k.blend"
+      }
+    },
+    "oil_lamp": {
+      "id": "vintage_oil_lamp",
+      "page": "https://polyhaven.com/a/vintage_oil_lamp",
+      "license": "CC0-1.0",
+      "authors": [
+        "Monsta3D"
+      ],
+      "files": {
+        "blend": "assets/polyhaven/vintage_oil_lamp/vintage_oil_lamp_1k.blend"
+      }
+    }
+  }
+}
