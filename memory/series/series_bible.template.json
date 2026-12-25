@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "series_id": "",
+  "title": "",
+  "genre": "",
+  "language": "",
+  "premise": "",
+  "canon": {
+    "characters": [],
+    "locations": []
+  },
+  "timeline": [],
+  "open_threads": [],
+  "episode_summaries": [],
+  "planned": [],
+  "notes": "Starter template. Populate only after user approval; planned ideas are not canon."
+}

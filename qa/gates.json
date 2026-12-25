@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "release_gates": [
+    {
+      "id": "video_exists",
+      "severity": "block",
+      "check": "final_video_exists"
+    },
+    {
+      "id": "video_probe",
+      "severity": "block",
+      "check": "ffprobe_metadata_present"
+    },
+    {
+      "id": "mechanical_qa",
+      "severity": "block",
+      "check": "mechanical_report_pass"
+    },
+    {
+      "id": "style_consistency",
+      "severity": "block",
+      "check": "review_style_lock_against_video"
+    },
+    {
+      "id": "story_clarity",
+      "severity": "block",
+      "check": "review_story_and_payoff"
+    },
+    {
+      "id": "caption_readability",
+      "severity": "block",
+      "check": "review_caption_readability"
+    },
+    {
+      "id": "audio_quality",
+      "severity": "block",
+      "check": "review_audio_clarity_and_balance"
+    },
+    {
+      "id": "rights_and_safety",
+      "severity": "block",
+      "check": "review_rights_safety_and_claims"
+    }
+  ],
+  "review_policy": "Fresh QA must use a separate invocation/context seeded only with final artifacts and this packet. If no independent reviewer is configured, status is NEEDS_HUMAN_REVIEW, never PASS."
+}
