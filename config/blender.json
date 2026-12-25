@@ -1,8 +1,0 @@
-{
-  "version": 1,
-  "default_backend": "legacy",
-  "engine": "EEVEE",
-  "samples": 32,
-  "preview_fraction": 0.35,
-  "default_seed": 17
-}
