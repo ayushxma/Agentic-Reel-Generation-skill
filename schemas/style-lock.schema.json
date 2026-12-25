@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "world",
+    "style",
+    "maahaul",
+    "palette",
+    "character_bible"
+  ],
+  "properties": {
+    "world": {
+      "type": "string"
+    },
+    "style": {
+      "type": "string"
+    },
+    "maahaul": {
+      "type": "string"
+    },
+    "palette": {
+      "type": [
+        "array",
+        "object",
+        "string"
+      ]
+    },
+    "character_bible": {
+      "type": [
+        "array",
+        "object",
+        "string"
+      ]
+    }
+  }
+}

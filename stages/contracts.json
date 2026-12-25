@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "hash_algorithm": "sha256",
+  "rules": [
+    "Every downstream stage records hashes of the exact upstream inputs it consumed.",
+    "A changed upstream hash invalidates dependent outputs; rerun from the earliest changed stage.",
+    "Agents may write only artifacts assigned to their stage.",
+    "A style-lock change requires an approved change request and downstream regeneration."
+  ],
+  "stages": [
+    {
+      "id": "brief",
+      "owner": "Producer",
+      "inputs": [],
+      "outputs": [
+        "work/brief.json"
+      ],
+      "mutability": "write-once",
+      "input_policy": "read-only"
+    },
+    {
+      "id": "research",
+      "owner": "Research & Continuity",
+      "inputs": [
+        "work/brief.json"
+      ],
+      "outputs": [
+        "work/research.json"
+      ],
+      "mutability": "write-once",
+      "input_policy": "read-only"
+    },
+    {
+      "id": "script",
+      "owner": "Writer",
+      "inputs": [
+        "work/brief.json",
+        "work/research.json"
+      ],
+      "outputs": [
+        "work/script.json",
+        "work/lines.txt"
+      ],
+      "mutability": "write-once",
+      "input_policy": "read-only"
+    },
+    {
+      "id": "style",
+      "owner": "Art Director",
+      "inputs": [
+        "work/brief.json"
+      ],
+      "outputs": [
+        "work/style-lock.json"
+      ],
+      "mutability": "write-once",
+      "input_policy": "read-only",
+      "schema_ref": "schemas/style-lock.schema.json"
+    },
+    {
+      "id": "timing",
+      "owner": "Timing",
+      "inputs": [
+        "work/lines.txt"
+      ],
+      "outputs": [
+        "work/timing.json"
+      ],
+      "mutability": "write-once",
+      "input_policy": "read-only"
+    },
+    {
+      "id": "render",
+      "owner": "Render",
+      "inputs": [
+        "work/script.json",
+        "work/style-lock.json",
+        "work/timing.json"
+      ],
+      "outputs": [
+        "output/final.mp4"
+      ],
+      "mutability": "write-once",
+      "input_policy": "read-only",
+      "plan_schema_ref": "schemas/reel-plan.schema.json"
+    },
+    {
+      "id": "release-qa",
+      "owner": "Release Evidence",
+      "inputs": [
+        "output/final.mp4",
+        "work/brief.json",
+        "work/style-lock.json"
+      ],
+      "outputs": [
+        "qa/release-report.json"
+      ],
+      "mutability": "append-only",
+      "input_policy": "read-only"
+    }
+  ],
+  "role_stage_map": {
+    "00": "brief",
+    "01": "script",
+    "02": "script",
+    "03": "timing",
+    "04": "timing",
+    "05": "timing",
+    "06": "style",
+    "07": "release-qa",
+    "08": "release-qa",
+    "09": "render",
+    "10": "render",
+    "11": "research",
+    "12": "release-qa"
+  }
+}
